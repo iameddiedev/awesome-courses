@@ -14,6 +14,7 @@
   - [Full Stack Open](#full-stack-open)
   - [The Odin Project](#the-odin-project)
   - [ITOO](#itoo)
+  - [Sabertario](#sabertario)
   - [Scrimba](#scrimba)
   - [Makigas](#makigas)
   - [Capacítate para el Empleo](#capacitate-para-el-empleo)
@@ -223,6 +224,25 @@ Plataforma con instructores personalizados.
 - [Lenguaje COBOL desde cero](https://itoo.dev/p/lenguaje-cobol-desde-0?affcode=600175_4eur2cvy)
 - [Cómo instalar cualquier CMS en un Hosting](https://itoo.dev/p/como-instalar-cualquier-cms-en-un-hosting?affcode=600175_4eur2cvy)
 - Programación Básica
+
+<a id="sabertario"></a>
+
+### 📚 Sabertario [🔗](https://sabertario.com/)
+
+Directorio de más de 120 cursos y tutoriales gratuitos organizados por categoría. Enlaza a recursos publicados por terceros (no aloja los cursos).
+
+➡️ [sabertario.com](https://sabertario.com/)
+
+- Programación
+- Idiomas
+- Diseño y creatividad
+- Música
+- Ciencia y matemáticas
+- Ciberseguridad
+- Electrónica y Arduino
+- Oficios y guías prácticas
+- Lengua de signos
+- Y muchas más categorías
 
 <a id="scrimba"></a>
 
